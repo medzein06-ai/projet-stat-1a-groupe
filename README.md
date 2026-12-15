@@ -11,8 +11,7 @@ Analyser les résultats du Loto pour tenter de découvrir les combinaisons gagna
 - **Analyser** : produire des statistiques et visualisations
 
 ## Utilisation
- Cloner le dépôt Git.
- Ouvrir le projet dans RStudio.
- Exécuter `renv::restore()` pour installer les dépendances.
- Lancer les scripts d'analyse.
-
+1. Cloner le dépôt Git.
+2. Ouvrir le projet dans RStudio.
+3. Exécuter `renv::restore()` pour installer les dépendances.
+4. Lancer les scripts d'analyse.
